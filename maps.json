@@ -1,0 +1,18 @@
+{
+  "version": "2026-07-08",
+  "baseUrl": "https://github.com/FarZenDev/t6-map-manager-maps/releases/latest/download/",
+  "maps": [
+    { "id": "bonus_survival", "asset": "bonus_survival.zip", "bytes": 195719 },
+    { "id": "city_of_mars", "asset": "city_of_mars.zip", "bytes": 209048633 },
+    { "id": "firetunnel", "asset": "firetunnel.gsc", "bytes": 13734 },
+    { "id": "minecraft", "asset": "minecraft.zip", "bytes": 61861291 },
+    { "id": "resident_evil_7", "asset": "resident_evil_7.zip", "bytes": 80250192 },
+    { "id": "skyfall_prototype", "asset": "skyfall_prototype.rar", "bytes": 242840 },
+    { "id": "skyfall_reimagined", "asset": "skyfall_reimagined.zip", "bytes": 357597 },
+    { "id": "springfield", "asset": "springfield.zip", "bytes": 94636265 },
+    { "id": "tranzit_reimagined", "asset": "tranzit_reimagined.zip", "bytes": 38448925 },
+    { "id": "tranzit_revamped", "asset": "tranzit_revamped.zip", "bytes": 52265784 },
+    { "id": "worlds_smallest_map", "asset": "worlds_smallest_map.gsc", "bytes": 19871 },
+    { "id": "zm_frontend", "asset": "zm_frontend.zip", "bytes": 811192006 }
+  ]
+}
